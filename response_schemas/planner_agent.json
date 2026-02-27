@@ -1,0 +1,41 @@
+{
+  "agent_name": "Planner Agent",
+  "agent_id": "69a1c15653640313a0519ec5",
+  "description": "Analyzes the user's business problem description and generates a structured step-by-step execution plan. Each step is classified by action type (ANALYSIS, EMAIL, SMS, WHATSAPP, REPORT, DATA_UPDATE). Outputs a plan array consumed by downstream agents.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "plan_title": "string",
+    "total_steps": "number",
+    "steps": [
+      {
+        "step_number": "number",
+        "title": "string",
+        "description": "string",
+        "action_type": "string",
+        "priority": "string",
+        "estimated_impact": "string"
+      }
+    ],
+    "summary": "string",
+    "has_executable_actions": "boolean"
+  },
+  "example_response": {
+    "plan_title": "sample string",
+    "total_steps": 0,
+    "steps": [
+      {
+        "step_number": 0,
+        "title": "sample string",
+        "description": "sample string",
+        "action_type": "sample string",
+        "priority": "sample string",
+        "estimated_impact": "sample string"
+      }
+    ],
+    "summary": "sample string",
+    "has_executable_actions": false
+  },
+  "schema_file": "response_schemas/planner_agent.json"
+}

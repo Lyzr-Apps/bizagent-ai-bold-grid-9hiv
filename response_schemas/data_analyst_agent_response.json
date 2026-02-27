@@ -1,0 +1,68 @@
+{
+  "agent_name": "Data Analyst Agent",
+  "agent_id": "69a1c15653640313a0519ec7",
+  "description": "Analyzes uploaded datasets (CSV/Excel) to produce statistical insights, trend analysis, and chart-ready data. If no dataset is uploaded, provides text-based analytical insights from the problem description alone.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_type": "string",
+    "insights": [
+      "string"
+    ],
+    "charts": [
+      {
+        "chart_type": "string",
+        "title": "string",
+        "data": [
+          {
+            "name": "string",
+            "value": "number"
+          }
+        ],
+        "description": "string"
+      }
+    ],
+    "recommendations": [
+      "string"
+    ],
+    "summary": "string",
+    "key_metrics": [
+      {
+        "metric_name": "string",
+        "value": "string",
+        "trend": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "analysis_type": "sample string",
+    "insights": [
+      "sample string"
+    ],
+    "charts": [
+      {
+        "chart_type": "sample string",
+        "title": "sample string",
+        "data": [
+          {
+            "name": "sample string",
+            "value": 0
+          }
+        ],
+        "description": "sample string"
+      }
+    ],
+    "recommendations": [
+      "sample string"
+    ],
+    "summary": "sample string",
+    "key_metrics": [
+      {
+        "metric_name": "sample string",
+        "value": "sample string",
+        "trend": "sample string"
+      }
+    ]
+  }
+}

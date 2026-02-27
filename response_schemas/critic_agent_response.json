@@ -1,0 +1,52 @@
+{
+  "agent_name": "Critic Agent",
+  "agent_id": "69a1c157826ad862d4515911",
+  "description": "Verifies all actions taken by the Execution Agent. Checks delivery status of emails/SMS, validates report generation, and retries any failed actions. Produces a final verification summary with pass/fail status for each action.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "total_actions_verified": "number",
+    "passed": "number",
+    "failed": "number",
+    "verifications": [
+      {
+        "action_type": "string",
+        "recipient": "string",
+        "status": "string",
+        "details": "string",
+        "retry_suggested": "boolean"
+      }
+    ],
+    "overall_verdict": "string",
+    "verdict_details": "string",
+    "retry_actions": [
+      "number"
+    ],
+    "recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "total_actions_verified": 0,
+    "passed": 0,
+    "failed": 0,
+    "verifications": [
+      {
+        "action_type": "sample string",
+        "recipient": "sample string",
+        "status": "sample string",
+        "details": "sample string",
+        "retry_suggested": false
+      }
+    ],
+    "overall_verdict": "sample string",
+    "verdict_details": "sample string",
+    "retry_actions": [
+      0
+    ],
+    "recommendations": [
+      "sample string"
+    ]
+  }
+}

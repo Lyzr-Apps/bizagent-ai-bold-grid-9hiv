@@ -1,0 +1,46 @@
+{
+  "workflow_name": "BizAgent AI — Autonomous Business Assistant",
+  "workflow_type": "sequential_pipeline",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "planner_agent",
+      "type": "Agent",
+      "label": "Planner Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1c15653640313a0519ec5"
+    },
+    {
+      "id": "data_analyst_agent",
+      "type": "Agent",
+      "label": "Data Analyst Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1c15653640313a0519ec7"
+    },
+    {
+      "id": "execution_agent",
+      "type": "Agent",
+      "label": "Execution Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1c1578bb3a2f2a7fbeee9"
+    },
+    {
+      "id": "critic_agent",
+      "type": "Agent",
+      "label": "Critic Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a1c157826ad862d4515911"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "planner_agent" },
+    { "source": "planner_agent", "target": "data_analyst_agent" },
+    { "source": "data_analyst_agent", "target": "execution_agent" },
+    { "source": "execution_agent", "target": "critic_agent" }
+  ]
+}

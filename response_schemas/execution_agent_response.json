@@ -1,0 +1,58 @@
+{
+  "agent_name": "Execution Agent",
+  "agent_id": "69a1c1578bb3a2f2a7fbeee9",
+  "description": "Reads the Planner's plan output and executes only the steps marked as actionable (EMAIL, SMS, WHATSAPP, REPORT). Extracts contacts from uploaded files, auto-generates editable email/SMS drafts, and sends after user confirmation. Skips execution if no actionable steps exist in the plan.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "has_actions": "boolean",
+    "total_actions": "number",
+    "actions_executed": [
+      {
+        "action_type": "string",
+        "recipient": "string",
+        "status": "string",
+        "message_preview": "string",
+        "timestamp": "string"
+      }
+    ],
+    "drafts": [
+      {
+        "type": "string",
+        "subject": "string",
+        "body": "string",
+        "variables_used": [
+          "string"
+        ]
+      }
+    ],
+    "execution_summary": "string",
+    "contacts_processed": "number"
+  },
+  "example_response": {
+    "has_actions": false,
+    "total_actions": 0,
+    "actions_executed": [
+      {
+        "action_type": "sample string",
+        "recipient": "sample string",
+        "status": "sample string",
+        "message_preview": "sample string",
+        "timestamp": "sample string"
+      }
+    ],
+    "drafts": [
+      {
+        "type": "sample string",
+        "subject": "sample string",
+        "body": "sample string",
+        "variables_used": [
+          "sample string"
+        ]
+      }
+    ],
+    "execution_summary": "sample string",
+    "contacts_processed": 0
+  }
+}
